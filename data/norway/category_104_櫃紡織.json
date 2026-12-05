@@ -5,21 +5,21 @@
     "stock_name": "雙邦",
     "is_taiwan50": false,
     "category": "櫃紡織",
-    "threshold_code": 30,
-    "threshold_shares": 400,
+    "threshold_code": 10,
+    "threshold_shares": 1000,
     "weekly_changes": {
-      "20261022": 0.14,
       "20261030": 0.09,
       "20261106": 0.19,
       "20261113": 0.49,
       "20261120": 0.8,
-      "20261127": 0.24
+      "20261127": 0.24,
+      "20261204": 0.0
     },
-    "latest_change": 0.24,
-    "total_change": 1.95,
+    "latest_change": 0.0,
+    "total_change": 1.81,
     "last_week_hold_pct": 63.82,
-    "close_price": 18.0,
-    "price_change": -0.25
+    "close_price": 18.05,
+    "price_change": 0.0
   },
   {
     "rank": 2,
@@ -27,21 +27,21 @@
     "stock_name": "銘旺實",
     "is_taiwan50": false,
     "category": "櫃紡織",
-    "threshold_code": 10,
-    "threshold_shares": 1000,
+    "threshold_code": 21,
+    "threshold_shares": 0,
     "weekly_changes": {
-      "20261022": 0.0,
       "20261030": 0.0,
       "20261106": 0.0,
       "20261113": 0.81,
       "20261120": 0.03,
-      "20261127": 0.02
+      "20261127": 0.02,
+      "20261204": 0.02
     },
     "latest_change": 0.02,
-    "total_change": 0.86,
-    "last_week_hold_pct": 56.32,
-    "close_price": 16.0,
-    "price_change": 0.3
+    "total_change": 0.88,
+    "last_week_hold_pct": 56.34,
+    "close_price": 15.7,
+    "price_change": 0.0
   },
   {
     "rank": 3,
@@ -49,21 +49,21 @@
     "stock_name": "郡都開發",
     "is_taiwan50": false,
     "category": "櫃紡織",
-    "threshold_code": 30,
+    "threshold_code": 31,
     "threshold_shares": 400,
     "weekly_changes": {
-      "20261022": -0.06,
       "20261030": 0.02,
       "20261106": -0.14,
       "20261113": 0.0,
       "20261120": 0.5,
-      "20261127": -0.04
+      "20261127": -0.04,
+      "20261204": 0.03
     },
-    "latest_change": -0.04,
-    "total_change": 0.28,
-    "last_week_hold_pct": 66.37,
-    "close_price": 10.25,
-    "price_change": 0.2
+    "latest_change": 0.03,
+    "total_change": 0.37,
+    "last_week_hold_pct": 66.4,
+    "close_price": 10.9,
+    "price_change": -0.05
   },
   {
     "rank": 4,
@@ -71,21 +71,21 @@
     "stock_name": "東隆興",
     "is_taiwan50": false,
     "category": "櫃紡織",
-    "threshold_code": 31,
+    "threshold_code": 50,
     "threshold_shares": 400,
     "weekly_changes": {
-      "20261022": 0.06,
       "20261030": 0.02,
       "20261106": 0.0,
       "20261113": 0.09,
       "20261120": 0.02,
-      "20261127": 0.03
+      "20261127": 0.03,
+      "20261204": 0.05
     },
-    "latest_change": 0.03,
-    "total_change": 0.22,
-    "last_week_hold_pct": 62.75,
-    "close_price": 13.05,
-    "price_change": 0.15
+    "latest_change": 0.05,
+    "total_change": 0.21,
+    "last_week_hold_pct": 62.8,
+    "close_price": 13.0,
+    "price_change": -0.05
   },
   {
     "rank": 5,
@@ -93,21 +93,21 @@
     "stock_name": "竣邦-KY",
     "is_taiwan50": false,
     "category": "櫃紡織",
-    "threshold_code": 31,
+    "threshold_code": 50,
     "threshold_shares": 400,
     "weekly_changes": {
-      "20261022": -0.04,
       "20261030": 0.79,
       "20261106": -0.6,
       "20261113": 0.74,
       "20261120": -0.69,
-      "20261127": -0.07
+      "20261127": -0.07,
+      "20261204": 0.0
     },
-    "latest_change": -0.07,
-    "total_change": 0.13,
+    "latest_change": 0.0,
+    "total_change": 0.17,
     "last_week_hold_pct": 75.71,
-    "close_price": 50.5,
-    "price_change": -0.3
+    "close_price": 50.7,
+    "price_change": -0.2
   },
   {
     "rank": 6,
@@ -118,18 +118,18 @@
     "threshold_code": 32,
     "threshold_shares": 0,
     "weekly_changes": {
-      "20261022": 0.0,
       "20261030": 0.0,
       "20261106": 0.0,
       "20261113": 0.0,
       "20261120": 0.0,
-      "20261127": 0.0
+      "20261127": 0.0,
+      "20261204": 0.0
     },
     "latest_change": 0.0,
     "total_change": 0.0,
     "last_week_hold_pct": 59.06,
-    "close_price": 33.5,
-    "price_change": 0.05
+    "close_price": 34.0,
+    "price_change": 0.45
   },
   {
     "rank": 7,
@@ -137,20 +137,20 @@
     "stock_name": "金洲",
     "is_taiwan50": false,
     "category": "櫃紡織",
-    "threshold_code": 20,
-    "threshold_shares": 0,
+    "threshold_code": 31,
+    "threshold_shares": 400,
     "weekly_changes": {
-      "20261022": 0.03,
       "20261030": 0.0,
       "20261106": 0.01,
       "20261113": 0.0,
       "20261120": 0.0,
-      "20261127": -0.07
+      "20261127": -0.07,
+      "20261204": -0.01
     },
-    "latest_change": -0.07,
-    "total_change": -0.03,
-    "last_week_hold_pct": 46.01,
-    "close_price": 45.7,
+    "latest_change": -0.01,
+    "total_change": -0.07,
+    "last_week_hold_pct": 46.0,
+    "close_price": 45.2,
     "price_change": -0.25
   },
   {
@@ -159,21 +159,21 @@
     "stock_name": "飛寶企業",
     "is_taiwan50": false,
     "category": "櫃紡織",
-    "threshold_code": 40,
-    "threshold_shares": 200,
+    "threshold_code": 32,
+    "threshold_shares": 0,
     "weekly_changes": {
-      "20261022": -0.03,
       "20261030": -0.04,
       "20261106": -0.14,
       "20261113": -0.02,
       "20261120": 0.0,
-      "20261127": 0.0
+      "20261127": 0.0,
+      "20261204": 0.0
     },
     "latest_change": 0.0,
-    "total_change": -0.23,
+    "total_change": -0.2,
     "last_week_hold_pct": 69.05,
-    "close_price": 0.0,
-    "price_change": 0.0
+    "close_price": 16.7,
+    "price_change": 0.6
   },
   {
     "rank": 9,
@@ -181,21 +181,21 @@
     "stock_name": "新昕纖",
     "is_taiwan50": false,
     "category": "櫃紡織",
-    "threshold_code": 20,
-    "threshold_shares": 0,
+    "threshold_code": 31,
+    "threshold_shares": 400,
     "weekly_changes": {
-      "20261022": 0.18,
       "20261030": 0.08,
       "20261106": 0.04,
       "20261113": 0.0,
       "20261120": 0.0,
-      "20261127": -0.63
+      "20261127": -0.63,
+      "20261204": 0.0
     },
-    "latest_change": -0.63,
-    "total_change": -0.33,
+    "latest_change": 0.0,
+    "total_change": -0.51,
     "last_week_hold_pct": 77.84,
-    "close_price": 0.0,
-    "price_change": 0.0
+    "close_price": 9.4,
+    "price_change": -0.02
   },
   {
     "rank": 10,
@@ -206,17 +206,17 @@
     "threshold_code": 32,
     "threshold_shares": 0,
     "weekly_changes": {
-      "20261022": -0.08,
       "20261030": 0.0,
       "20261106": -0.74,
       "20261113": 0.0,
       "20261120": 0.0,
-      "20261127": 0.0
+      "20261127": 0.0,
+      "20261204": 0.0
     },
     "latest_change": 0.0,
-    "total_change": -0.82,
+    "total_change": -0.74,
     "last_week_hold_pct": 55.45,
-    "close_price": 13.75,
-    "price_change": -0.45
+    "close_price": 14.2,
+    "price_change": 0.1
   }
 ]
