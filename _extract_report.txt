@@ -1,0 +1,26 @@
+﻿=== DUAL 00981A (憭???眺+?縑??眺) ===
+{'id': '6805', 'name': '撖???, 'close': 1335.0, 'chg%': 9.88, 'foreign_net': 293509, 'trust_net': -162298, 'fh_pct': 62.0, 'fh_chg': 0.82, 'score': 52, 'm_chg': 7, 'm_chg%': 0.38, 's_chg': -2, 'm_ratio': 0.0027}
+{'id': '6510', 'name': '蝎暹葫', 'close': 1745.0, 'chg%': 4.18, 'foreign_net': 280958, 'trust_net': 280958, 'fh_pct': 57.22, 'fh_chg': 0.75, 'score': 42, 'm_chg': 2, 'm_chg%': 0.24, 's_chg': 9, 'm_ratio': 0.0312}
+
+=== DUAL 00982A (憭?/?縑??眺 + 憭扳憓?) ===
+{'id': '2548', 'name': '?臬', 'close': 110.0, 'chg%': 0.0, 'foreign_net': -1080375, 'trust_net': 3997000, 'fh_pct': 54.53, 'fh_chg': 2.72, 'score': 73, 'm_chg': -57, 'm_chg%': -3.37, 's_chg': 46, 'm_ratio': 0.4574}
+{'id': '3491', 'name': '??蝘?, 'close': 1490.0, 'chg%': -1.0, 'foreign_net': 29897, 'trust_net': 29897, 'fh_pct': 39.89, 'fh_chg': 0.76, 'score': 65, 'm_chg': -51, 'm_chg%': -2.17, 's_chg': -33, 'm_ratio': 0.0165}
+{'id': '2327', 'name': '?楊*', 'close': 341.0, 'chg%': 4.28, 'foreign_net': 2315390, 'trust_net': -307005, 'fh_pct': 62.55, 'fh_chg': 0.09, 'score': 60, 'm_chg': -188, 'm_chg%': -0.58, 's_chg': 29, 'm_ratio': 0.0109}
+{'id': '2428', 'name': '?', 'close': 162.5, 'chg%': 2.85, 'foreign_net': 24016, 'trust_net': 1000, 'fh_pct': 61.62, 'fh_chg': 0.55, 'score': 60, 'm_chg': -11, 'm_chg%': -0.64, 's_chg': 0, 'm_ratio': 0.0023}
+{'id': '2885', 'name': '?之??, 'close': 58.8, 'chg%': 2.44, 'foreign_net': 1813101, 'trust_net': -1854968, 'fh_pct': 83.31, 'fh_chg': 0.01, 'score': 60, 'm_chg': -11, 'm_chg%': -1.06, 's_chg': 1, 'm_ratio': 0.0097}
+{'id': '7769', 'name': '暾餃?', 'close': 2555.0, 'chg%': 6.24, 'foreign_net': 188276, 'trust_net': -160896, 'fh_pct': 68.83, 'fh_chg': 0.58, 'score': 60, 'm_chg': -24, 'm_chg%': -3.51, 's_chg': 0, 'm_ratio': 0.0061}
+{'id': '6805', 'name': '撖???, 'close': 1335.0, 'chg%': 9.88, 'foreign_net': 293509, 'trust_net': -162298, 'fh_pct': 62.0, 'fh_chg': 0.82, 'score': 52, 'm_chg': 7, 'm_chg%': 0.38, 's_chg': -2, 'm_ratio': 0.0027}
+{'id': '8210', 'name': '?方?', 'close': 448.0, 'chg%': 4.92, 'foreign_net': 138016, 'trust_net': -1000, 'fh_pct': 57.45, 'fh_chg': 0.39, 'score': 50, 'm_chg': -9, 'm_chg%': -0.24, 's_chg': -4, 'm_ratio': 0.0029}
+{'id': '6257', 'name': '?賣', 'close': 132.5, 'chg%': 4.74, 'foreign_net': 3092310, 'trust_net': -3675000, 'fh_pct': 47.92, 'fh_chg': 0.04, 'score': 50, 'm_chg': 29, 'm_chg%': 0.26, 's_chg': 0, 'm_ratio': 0.001}
+{'id': '3324', 'name': '?暑', 'close': 880.0, 'chg%': 10.0, 'foreign_net': 61976, 'trust_net': 61976, 'fh_pct': 55.38, 'fh_chg': 0.7, 'score': 50, 'm_chg': -88, 'm_chg%': -2.25, 's_chg': 5, 'm_ratio': 0.0236}
+{'id': '2316', 'name': '璆???, 'close': 154.0, 'chg%': -2.22, 'foreign_net': -404502, 'trust_net': 1850000, 'fh_pct': 63.36, 'fh_chg': 2.88, 'score': 48, 'm_chg': 200, 'm_chg%': 6.15, 's_chg': 1, 'm_ratio': 0.4326}
+{'id': '3036', 'name': '??', 'close': 217.5, 'chg%': -2.9, 'foreign_net': -6160343, 'trust_net': 15662722, 'fh_pct': 84.82, 'fh_chg': 0.48, 'score': 48, 'm_chg': -593, 'm_chg%': -7.22, 's_chg': 459, 'm_ratio': 0.4245}
+{'id': '2451', 'name': '?菔?', 'close': 301.5, 'chg%': 1.17, 'foreign_net': -811911, 'trust_net': 6207000, 'fh_pct': 76.46, 'fh_chg': 1.59, 'score': 48, 'm_chg': 35, 'm_chg%': 1.25, 's_chg': 214, 'm_ratio': 0.5568}
+{'id': '6510', 'name': '蝎暹葫', 'close': 1745.0, 'chg%': 4.18, 'foreign_net': 280958, 'trust_net': 280958, 'fh_pct': 57.22, 'fh_chg': 0.75, 'score': 42, 'm_chg': 2, 'm_chg%': 0.24, 's_chg': 9, 'm_ratio': 0.0312}
+{'id': '2330', 'name': '?啁???, 'close': 2140.0, 'chg%': 0.94, 'foreign_net': -805739, 'trust_net': 919093, 'fh_pct': 86.84, 'fh_chg': 0.02, 'score': 40, 'm_chg': -485, 'm_chg%': -1.76, 's_chg': 9, 'm_ratio': 0.001}
+{'id': '2360', 'name': '?渲?', 'close': 934.0, 'chg%': 5.3, 'foreign_net': -172321, 'trust_net': 28979, 'fh_pct': 70.06, 'fh_chg': 0.07, 'score': 40, 'm_chg': -12, 'm_chg%': -1.21, 's_chg': 0, 'm_ratio': 0.0379}
+{'id': '2059', 'name': '撌?', 'close': 6455.0, 'chg%': 9.97, 'foreign_net': -215007, 'trust_net': 52841, 'fh_pct': 65.47, 'fh_chg': 0.89, 'score': 40, 'm_chg': 9, 'm_chg%': 2.65, 's_chg': 0, 'm_ratio': 0.0}
+{'id': '8464', 'name': '??', 'close': 352.5, 'chg%': 0.71, 'foreign_net': -150209, 'trust_net': 115000, 'fh_pct': 87.76, 'fh_chg': 0.17, 'score': 40, 'm_chg': -1, 'm_chg%': -2.38, 's_chg': 0, 'm_ratio': 0.0}
+{'id': '1319', 'name': '?梢', 'close': 75.1, 'chg%': 1.08, 'foreign_net': -521156, 'trust_net': 200000, 'fh_pct': 79.92, 'fh_chg': 0.43, 'score': 38, 'm_chg': 34, 'm_chg%': 0.67, 's_chg': -1, 'm_ratio': 0.0008}
+{'id': '6669', 'name': '蝺舐?', 'close': 1640.0, 'chg%': 3.47, 'foreign_net': -452982, 'trust_net': 447399, 'fh_pct': 73.74, 'fh_chg': 0.02, 'score': 38, 'm_chg': -22, 'm_chg%': -0.67, 's_chg': -87, 'm_ratio': 0.0579}
+{'id': '5289', 'name': '摰?', 'close': 800.0, 'chg%': 2.7, 'foreign_net': 57011, 'trust_net': 57011, 'fh_pct': 28.29, 'fh_chg': 0.62, 'score': 38, 'm_chg': -22, 'm_chg%': -0.65, 's_chg': -7, 'm_ratio': 0.0089}
