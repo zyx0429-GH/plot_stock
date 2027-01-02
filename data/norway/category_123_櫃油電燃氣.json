@@ -5,86 +5,86 @@
     "stock_name": "北基",
     "is_taiwan50": false,
     "category": "櫃油電燃氣",
-    "threshold_code": 30,
-    "threshold_shares": 400,
+    "threshold_code": 10,
+    "threshold_shares": 1000,
     "weekly_changes": {
-      "20261120": 0.07,
       "20261127": -0.02,
       "20261204": 0.01,
       "20261211": 0.01,
       "20261218": 0.15,
-      "20261224": 0.02
+      "20261224": 0.02,
+      "20261231": -0.02
     },
-    "latest_change": 0.02,
-    "total_change": 0.24,
-    "last_week_hold_pct": 83.87,
-    "close_price": 11.35,
-    "price_change": -0.1
+    "latest_change": -0.02,
+    "total_change": 0.15,
+    "last_week_hold_pct": 83.85,
+    "close_price": 11.3,
+    "price_change": 0.0
   },
   {
     "rank": 2,
-    "stock_code": "8931",
-    "stock_name": "大汽電",
-    "is_taiwan50": false,
-    "category": "櫃油電燃氣",
-    "threshold_code": 30,
-    "threshold_shares": 400,
-    "weekly_changes": {
-      "20261120": 0.05,
-      "20261127": 0.0,
-      "20261204": 0.0,
-      "20261211": 0.0,
-      "20261218": 0.01,
-      "20261224": 0.0
-    },
-    "latest_change": 0.0,
-    "total_change": 0.06,
-    "last_week_hold_pct": 82.37,
-    "close_price": 38.7,
-    "price_change": 0.25
-  },
-  {
-    "rank": 3,
     "stock_code": "8917",
     "stock_name": "欣泰",
     "is_taiwan50": false,
     "category": "櫃油電燃氣",
-    "threshold_code": 30,
-    "threshold_shares": 400,
+    "threshold_code": 21,
+    "threshold_shares": 0,
     "weekly_changes": {
-      "20261120": 0.01,
       "20261127": 0.02,
       "20261204": 0.0,
       "20261211": 0.0,
       "20261218": 0.01,
-      "20261224": 0.0
+      "20261224": 0.0,
+      "20261231": 0.0
     },
     "latest_change": 0.0,
-    "total_change": 0.04,
+    "total_change": 0.03,
     "last_week_hold_pct": 82.97,
-    "close_price": 51.5,
-    "price_change": -0.4
+    "close_price": 0.0,
+    "price_change": 0.0
   },
   {
-    "rank": 4,
+    "rank": 3,
     "stock_code": "8908",
     "stock_name": "欣雄",
     "is_taiwan50": false,
     "category": "櫃油電燃氣",
-    "threshold_code": 31,
+    "threshold_code": 30,
     "threshold_shares": 400,
     "weekly_changes": {
-      "20261120": 0.0,
       "20261127": 0.0,
       "20261204": 0.0,
       "20261211": 0.01,
       "20261218": 0.0,
-      "20261224": 0.01
+      "20261224": 0.01,
+      "20261231": -0.01
     },
-    "latest_change": 0.01,
-    "total_change": 0.02,
-    "last_week_hold_pct": 89.09,
+    "latest_change": -0.01,
+    "total_change": 0.01,
+    "last_week_hold_pct": 89.08,
     "close_price": 38.55,
-    "price_change": 0.05
+    "price_change": 0.0
+  },
+  {
+    "rank": 4,
+    "stock_code": "8931",
+    "stock_name": "大汽電",
+    "is_taiwan50": false,
+    "category": "櫃油電燃氣",
+    "threshold_code": 21,
+    "threshold_shares": 0,
+    "weekly_changes": {
+      "20261127": 0.0,
+      "20261204": 0.0,
+      "20261211": 0.0,
+      "20261218": 0.01,
+      "20261224": 0.0,
+      "20261231": 0.0
+    },
+    "latest_change": 0.0,
+    "total_change": 0.01,
+    "last_week_hold_pct": 82.37,
+    "close_price": 39.8,
+    "price_change": 0.1
   }
 ]

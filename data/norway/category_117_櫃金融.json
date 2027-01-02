@@ -5,46 +5,90 @@
     "stock_name": "元大期貨",
     "is_taiwan50": false,
     "category": "櫃金融",
-    "threshold_code": 10,
-    "threshold_shares": 1000,
+    "threshold_code": 31,
+    "threshold_shares": 400,
     "weekly_changes": {
-      "20261120": 0.0,
       "20261127": 0.18,
       "20261204": -0.05,
       "20261211": 0.13,
       "20261218": 0.06,
-      "20261224": -0.11
+      "20261224": -0.11,
+      "20261231": -0.01
     },
-    "latest_change": -0.11,
-    "total_change": 0.21,
-    "last_week_hold_pct": 84.29,
-    "close_price": 84.2,
-    "price_change": -0.2
+    "latest_change": -0.01,
+    "total_change": 0.2,
+    "last_week_hold_pct": 84.28,
+    "close_price": 84.9,
+    "price_change": 0.6
   },
   {
     "rank": 2,
+    "stock_code": "6015",
+    "stock_name": "宏遠證",
+    "is_taiwan50": false,
+    "category": "櫃金融",
+    "threshold_code": 50,
+    "threshold_shares": 400,
+    "weekly_changes": {
+      "20261127": -0.05,
+      "20261204": -0.11,
+      "20261211": 0.09,
+      "20261218": 0.04,
+      "20261224": 0.09,
+      "20261231": 0.12
+    },
+    "latest_change": 0.12,
+    "total_change": 0.18,
+    "last_week_hold_pct": 49.96,
+    "close_price": 13.45,
+    "price_change": 0.05
+  },
+  {
+    "rank": 3,
     "stock_code": "6020",
     "stock_name": "大展證",
     "is_taiwan50": false,
     "category": "櫃金融",
-    "threshold_code": 21,
+    "threshold_code": 41,
     "threshold_shares": 0,
     "weekly_changes": {
-      "20261120": 0.01,
       "20261127": 0.06,
       "20261204": 0.01,
       "20261211": 0.02,
       "20261218": 0.0,
-      "20261224": 0.0
+      "20261224": 0.0,
+      "20261231": 0.01
     },
-    "latest_change": 0.0,
+    "latest_change": 0.01,
     "total_change": 0.1,
-    "last_week_hold_pct": 97.05,
-    "close_price": 18.5,
-    "price_change": 0.0
+    "last_week_hold_pct": 97.06,
+    "close_price": 18.7,
+    "price_change": 0.2
   },
   {
-    "rank": 3,
+    "rank": 4,
+    "stock_code": "6016",
+    "stock_name": "康和證",
+    "is_taiwan50": false,
+    "category": "櫃金融",
+    "threshold_code": 10,
+    "threshold_shares": 1000,
+    "weekly_changes": {
+      "20261127": -0.05,
+      "20261204": 0.05,
+      "20261211": -0.39,
+      "20261218": 0.33,
+      "20261224": 0.13,
+      "20261231": -0.06
+    },
+    "latest_change": -0.06,
+    "total_change": 0.01,
+    "last_week_hold_pct": 51.09,
+    "close_price": 14.9,
+    "price_change": 0.1
+  },
+  {
+    "rank": 5,
     "stock_code": "6028",
     "stock_name": "公勝保經",
     "is_taiwan50": false,
@@ -52,62 +96,18 @@
     "threshold_code": 32,
     "threshold_shares": 0,
     "weekly_changes": {
-      "20261120": 0.0,
       "20261127": 0.0,
       "20261204": 0.0,
       "20261211": 0.0,
       "20261218": 0.0,
-      "20261224": 0.0
+      "20261224": 0.0,
+      "20261231": 0.0
     },
     "latest_change": 0.0,
     "total_change": 0.0,
     "last_week_hold_pct": 62.42,
-    "close_price": 98.8,
-    "price_change": 0.1
-  },
-  {
-    "rank": 4,
-    "stock_code": "6015",
-    "stock_name": "宏遠證",
-    "is_taiwan50": false,
-    "category": "櫃金融",
-    "threshold_code": 31,
-    "threshold_shares": 400,
-    "weekly_changes": {
-      "20261120": -0.12,
-      "20261127": -0.05,
-      "20261204": -0.11,
-      "20261211": 0.09,
-      "20261218": 0.04,
-      "20261224": 0.09
-    },
-    "latest_change": 0.09,
-    "total_change": -0.06,
-    "last_week_hold_pct": 49.84,
-    "close_price": 13.25,
-    "price_change": -0.3
-  },
-  {
-    "rank": 5,
-    "stock_code": "6016",
-    "stock_name": "康和證",
-    "is_taiwan50": false,
-    "category": "櫃金融",
-    "threshold_code": 30,
-    "threshold_shares": 400,
-    "weekly_changes": {
-      "20261120": -0.16,
-      "20261127": -0.05,
-      "20261204": 0.05,
-      "20261211": -0.39,
-      "20261218": 0.33,
-      "20261224": 0.13
-    },
-    "latest_change": 0.13,
-    "total_change": -0.09,
-    "last_week_hold_pct": 51.15,
-    "close_price": 14.5,
-    "price_change": -0.35
+    "close_price": 100.0,
+    "price_change": 2.5
   },
   {
     "rank": 6,
@@ -115,46 +115,68 @@
     "stock_name": "美好證",
     "is_taiwan50": false,
     "category": "櫃金融",
-    "threshold_code": 30,
-    "threshold_shares": 400,
+    "threshold_code": 10,
+    "threshold_shares": 1000,
     "weekly_changes": {
-      "20261120": -0.03,
       "20261127": -0.11,
       "20261204": -0.1,
       "20261211": 0.02,
       "20261218": 0.05,
-      "20261224": 0.03
+      "20261224": 0.03,
+      "20261231": 0.01
     },
-    "latest_change": 0.03,
-    "total_change": -0.14,
-    "last_week_hold_pct": 90.85,
-    "close_price": 38.8,
-    "price_change": -0.4
+    "latest_change": 0.01,
+    "total_change": -0.1,
+    "last_week_hold_pct": 90.86,
+    "close_price": 39.2,
+    "price_change": -0.1
   },
   {
     "rank": 7,
-    "stock_code": "6026",
-    "stock_name": "福邦證",
+    "stock_code": "5864",
+    "stock_name": "致和證",
     "is_taiwan50": false,
     "category": "櫃金融",
     "threshold_code": 31,
     "threshold_shares": 400,
     "weekly_changes": {
-      "20261120": -0.11,
+      "20261127": -0.39,
+      "20261204": -0.2,
+      "20261211": -0.07,
+      "20261218": 0.2,
+      "20261224": -0.08,
+      "20261231": 0.22
+    },
+    "latest_change": 0.22,
+    "total_change": -0.32,
+    "last_week_hold_pct": 67.62,
+    "close_price": 19.25,
+    "price_change": -0.15
+  },
+  {
+    "rank": 8,
+    "stock_code": "6026",
+    "stock_name": "福邦證",
+    "is_taiwan50": false,
+    "category": "櫃金融",
+    "threshold_code": 30,
+    "threshold_shares": 400,
+    "weekly_changes": {
       "20261127": -0.3,
       "20261204": 0.01,
       "20261211": 0.06,
       "20261218": 0.0,
-      "20261224": 0.07
+      "20261224": 0.07,
+      "20261231": -0.17
     },
-    "latest_change": 0.07,
-    "total_change": -0.27,
-    "last_week_hold_pct": 51.15,
+    "latest_change": -0.17,
+    "total_change": -0.33,
+    "last_week_hold_pct": 50.98,
     "close_price": 13.75,
-    "price_change": -0.2
+    "price_change": 0.0
   },
   {
-    "rank": 8,
+    "rank": 9,
     "stock_code": "5878",
     "stock_name": "台名",
     "is_taiwan50": false,
@@ -162,39 +184,17 @@
     "threshold_code": 10,
     "threshold_shares": 1000,
     "weekly_changes": {
-      "20261120": 0.0,
       "20261127": -0.04,
       "20261204": -0.12,
       "20261211": -0.04,
       "20261218": -0.08,
-      "20261224": -0.19
+      "20261224": -0.19,
+      "20261231": -0.76
     },
-    "latest_change": -0.19,
-    "total_change": -0.47,
-    "last_week_hold_pct": 71.7,
-    "close_price": 30.55,
-    "price_change": -0.25
-  },
-  {
-    "rank": 9,
-    "stock_code": "5864",
-    "stock_name": "致和證",
-    "is_taiwan50": false,
-    "category": "櫃金融",
-    "threshold_code": 30,
-    "threshold_shares": 400,
-    "weekly_changes": {
-      "20261120": 0.04,
-      "20261127": -0.39,
-      "20261204": -0.2,
-      "20261211": -0.07,
-      "20261218": 0.2,
-      "20261224": -0.08
-    },
-    "latest_change": -0.08,
-    "total_change": -0.5,
-    "last_week_hold_pct": 67.4,
-    "close_price": 18.9,
-    "price_change": -0.55
+    "latest_change": -0.76,
+    "total_change": -1.23,
+    "last_week_hold_pct": 70.94,
+    "close_price": 30.1,
+    "price_change": -0.2
   }
 ]

@@ -1,69 +1,69 @@
 [
   {
     "rank": 1,
-    "stock_code": "3430",
-    "stock_name": "奇鈦科",
+    "stock_code": "4711",
+    "stock_name": "永純",
     "is_taiwan50": false,
     "category": "櫃化學",
-    "threshold_code": 32,
+    "threshold_code": 21,
     "threshold_shares": 0,
     "weekly_changes": {
-      "20261120": 1.28,
-      "20261127": 0.04,
-      "20261204": 0.01,
+      "20261127": 0.36,
+      "20261204": -0.01,
       "20261211": 0.0,
-      "20261218": 0.0,
-      "20261224": 0.0
+      "20261218": 0.53,
+      "20261224": 0.0,
+      "20261231": 0.0
     },
     "latest_change": 0.0,
-    "total_change": 1.33,
-    "last_week_hold_pct": 34.87,
-    "close_price": 72.8,
-    "price_change": -1.9
+    "total_change": 0.88,
+    "last_week_hold_pct": 60.04,
+    "close_price": 14.65,
+    "price_change": 0.05
   },
   {
     "rank": 2,
-    "stock_code": "4711",
-    "stock_name": "永純",
+    "stock_code": "4707",
+    "stock_name": "磐亞",
+    "is_taiwan50": false,
+    "category": "櫃化學",
+    "threshold_code": 31,
+    "threshold_shares": 400,
+    "weekly_changes": {
+      "20261127": 0.27,
+      "20261204": -0.05,
+      "20261211": 0.13,
+      "20261218": 0.12,
+      "20261224": -0.04,
+      "20261231": 0.35
+    },
+    "latest_change": 0.35,
+    "total_change": 0.78,
+    "last_week_hold_pct": 71.89,
+    "close_price": 20.75,
+    "price_change": 0.15
+  },
+  {
+    "rank": 3,
+    "stock_code": "6509",
+    "stock_name": "聚和",
     "is_taiwan50": false,
     "category": "櫃化學",
     "threshold_code": 30,
     "threshold_shares": 400,
     "weekly_changes": {
-      "20261120": 0.0,
-      "20261127": 0.36,
-      "20261204": -0.01,
-      "20261211": 0.0,
-      "20261218": 0.53,
-      "20261224": 0.0
+      "20261127": -0.32,
+      "20261204": 0.63,
+      "20261211": -0.27,
+      "20261218": 0.14,
+      "20261224": 0.25,
+      "20261231": 0.09
     },
-    "latest_change": 0.0,
-    "total_change": 0.88,
-    "last_week_hold_pct": 60.04,
-    "close_price": 14.5,
-    "price_change": -0.1
-  },
-  {
-    "rank": 3,
-    "stock_code": "4707",
-    "stock_name": "磐亞",
-    "is_taiwan50": false,
-    "category": "櫃化學",
-    "threshold_code": 10,
-    "threshold_shares": 1000,
-    "weekly_changes": {
-      "20261120": 0.08,
-      "20261127": 0.27,
-      "20261204": -0.05,
-      "20261211": 0.13,
-      "20261218": 0.12,
-      "20261224": -0.04
-    },
-    "latest_change": -0.04,
-    "total_change": 0.51,
-    "last_week_hold_pct": 71.54,
-    "close_price": 20.2,
-    "price_change": -0.4
+    "latest_change": 0.09,
+    "total_change": 0.52,
+    "last_week_hold_pct": 38.98,
+    "close_price": 43.25,
+    "price_change": 0.0
   },
   {
     "rank": 4,
@@ -71,153 +71,153 @@
     "stock_name": "台蠟",
     "is_taiwan50": false,
     "category": "櫃化學",
-    "threshold_code": 10,
-    "threshold_shares": 1000,
+    "threshold_code": 31,
+    "threshold_shares": 400,
     "weekly_changes": {
-      "20261120": 0.05,
       "20261127": -0.02,
       "20261204": -0.02,
       "20261211": 0.48,
       "20261218": -0.01,
-      "20261224": -0.2
+      "20261224": -0.2,
+      "20261231": -0.03
     },
-    "latest_change": -0.2,
-    "total_change": 0.28,
-    "last_week_hold_pct": 81.13,
-    "close_price": 18.45,
-    "price_change": 0.0
+    "latest_change": -0.03,
+    "total_change": 0.2,
+    "last_week_hold_pct": 81.1,
+    "close_price": 18.2,
+    "price_change": -0.3
   },
   {
     "rank": 5,
+    "stock_code": "4714",
+    "stock_name": "永捷",
+    "is_taiwan50": false,
+    "category": "櫃化學",
+    "threshold_code": 31,
+    "threshold_shares": 400,
+    "weekly_changes": {
+      "20261127": 0.28,
+      "20261204": -0.49,
+      "20261211": 0.56,
+      "20261218": -0.15,
+      "20261224": -0.16,
+      "20261231": 0.13
+    },
+    "latest_change": 0.13,
+    "total_change": 0.17,
+    "last_week_hold_pct": 28.15,
+    "close_price": 9.05,
+    "price_change": 0.14
+  },
+  {
+    "rank": 6,
     "stock_code": "4741",
     "stock_name": "泓瀚",
     "is_taiwan50": false,
     "category": "櫃化學",
-    "threshold_code": 30,
-    "threshold_shares": 400,
+    "threshold_code": 10,
+    "threshold_shares": 1000,
     "weekly_changes": {
-      "20261120": -0.07,
       "20261127": 0.05,
       "20261204": -0.04,
       "20261211": 0.02,
       "20261218": 0.12,
-      "20261224": 0.04
+      "20261224": 0.04,
+      "20261231": -0.03
     },
-    "latest_change": 0.04,
-    "total_change": 0.12,
-    "last_week_hold_pct": 48.12,
-    "close_price": 32.25,
-    "price_change": 0.15
+    "latest_change": -0.03,
+    "total_change": 0.16,
+    "last_week_hold_pct": 48.09,
+    "close_price": 33.6,
+    "price_change": 0.55
   },
   {
-    "rank": 6,
+    "rank": 7,
+    "stock_code": "3430",
+    "stock_name": "奇鈦科",
+    "is_taiwan50": false,
+    "category": "櫃化學",
+    "threshold_code": 32,
+    "threshold_shares": 0,
+    "weekly_changes": {
+      "20261127": 0.04,
+      "20261204": 0.01,
+      "20261211": 0.0,
+      "20261218": 0.0,
+      "20261224": 0.0,
+      "20261231": 0.0
+    },
+    "latest_change": 0.0,
+    "total_change": 0.05,
+    "last_week_hold_pct": 34.87,
+    "close_price": 75.9,
+    "price_change": 1.0
+  },
+  {
+    "rank": 8,
     "stock_code": "4767",
     "stock_name": "誠泰科技",
     "is_taiwan50": false,
     "category": "櫃化學",
-    "threshold_code": 21,
+    "threshold_code": 32,
     "threshold_shares": 0,
     "weekly_changes": {
-      "20261120": 0.0,
       "20261127": 0.0,
       "20261204": 0.04,
       "20261211": 0.01,
       "20261218": 0.0,
-      "20261224": 0.0
+      "20261224": 0.0,
+      "20261231": 0.0
     },
     "latest_change": 0.0,
     "total_change": 0.05,
     "last_week_hold_pct": 62.85,
     "close_price": 27.5,
-    "price_change": 0.0
-  },
-  {
-    "rank": 7,
-    "stock_code": "4706",
-    "stock_name": "大恭",
-    "is_taiwan50": false,
-    "category": "櫃化學",
-    "threshold_code": 31,
-    "threshold_shares": 400,
-    "weekly_changes": {
-      "20261120": -0.1,
-      "20261127": -0.01,
-      "20261204": 0.0,
-      "20261211": 0.18,
-      "20261218": -0.12,
-      "20261224": 0.0
-    },
-    "latest_change": 0.0,
-    "total_change": -0.05,
-    "last_week_hold_pct": 83.5,
-    "close_price": 41.1,
-    "price_change": 1.35
-  },
-  {
-    "rank": 8,
-    "stock_code": "4714",
-    "stock_name": "永捷",
-    "is_taiwan50": false,
-    "category": "櫃化學",
-    "threshold_code": 10,
-    "threshold_shares": 1000,
-    "weekly_changes": {
-      "20261120": -0.12,
-      "20261127": 0.28,
-      "20261204": -0.49,
-      "20261211": 0.56,
-      "20261218": -0.15,
-      "20261224": -0.16
-    },
-    "latest_change": -0.16,
-    "total_change": -0.08,
-    "last_week_hold_pct": 28.02,
-    "close_price": 8.85,
-    "price_change": -0.12
+    "price_change": 0.1
   },
   {
     "rank": 9,
-    "stock_code": "6509",
-    "stock_name": "聚和",
-    "is_taiwan50": false,
-    "category": "櫃化學",
-    "threshold_code": 50,
-    "threshold_shares": 400,
-    "weekly_changes": {
-      "20261120": -0.77,
-      "20261127": -0.32,
-      "20261204": 0.63,
-      "20261211": -0.27,
-      "20261218": 0.14,
-      "20261224": 0.25
-    },
-    "latest_change": 0.25,
-    "total_change": -0.34,
-    "last_week_hold_pct": 38.89,
-    "close_price": 41.7,
-    "price_change": -0.35
-  },
-  {
-    "rank": 10,
     "stock_code": "4772",
     "stock_name": "台特化",
     "is_taiwan50": false,
     "category": "櫃化學",
-    "threshold_code": 31,
+    "threshold_code": 30,
     "threshold_shares": 400,
     "weekly_changes": {
-      "20261120": -0.48,
       "20261127": 0.01,
       "20261204": -0.15,
       "20261211": 0.11,
       "20261218": -0.2,
-      "20261224": 0.21
+      "20261224": 0.21,
+      "20261231": -0.22
     },
-    "latest_change": 0.21,
-    "total_change": -0.5,
-    "last_week_hold_pct": 47.56,
-    "close_price": 170.0,
-    "price_change": -1.5
+    "latest_change": -0.22,
+    "total_change": -0.24,
+    "last_week_hold_pct": 47.34,
+    "close_price": 173.5,
+    "price_change": 2.5
+  },
+  {
+    "rank": 10,
+    "stock_code": "4706",
+    "stock_name": "大恭",
+    "is_taiwan50": false,
+    "category": "櫃化學",
+    "threshold_code": 30,
+    "threshold_shares": 400,
+    "weekly_changes": {
+      "20261127": -0.01,
+      "20261204": 0.0,
+      "20261211": 0.18,
+      "20261218": -0.12,
+      "20261224": 0.0,
+      "20261231": -0.4
+    },
+    "latest_change": -0.4,
+    "total_change": -0.35,
+    "last_week_hold_pct": 83.1,
+    "close_price": 42.5,
+    "price_change": 0.0
   },
   {
     "rank": 11,
@@ -225,21 +225,21 @@
     "stock_name": "國碳科",
     "is_taiwan50": false,
     "category": "櫃化學",
-    "threshold_code": 30,
+    "threshold_code": 31,
     "threshold_shares": 400,
     "weekly_changes": {
-      "20261120": -0.07,
       "20261127": -0.14,
       "20261204": -0.12,
       "20261211": -0.1,
       "20261218": -0.06,
-      "20261224": -0.1
+      "20261224": -0.1,
+      "20261231": -0.09
     },
-    "latest_change": -0.1,
-    "total_change": -0.59,
-    "last_week_hold_pct": 36.1,
-    "close_price": 36.45,
-    "price_change": -0.05
+    "latest_change": -0.09,
+    "total_change": -0.61,
+    "last_week_hold_pct": 36.01,
+    "close_price": 36.6,
+    "price_change": 0.1
   },
   {
     "rank": 12,
@@ -250,18 +250,18 @@
     "threshold_code": 10,
     "threshold_shares": 1000,
     "weekly_changes": {
-      "20261120": -0.56,
       "20261127": 0.06,
       "20261204": -0.12,
       "20261211": 0.0,
       "20261218": -0.02,
-      "20261224": -0.15
+      "20261224": -0.15,
+      "20261231": -0.55
     },
-    "latest_change": -0.15,
-    "total_change": -0.79,
-    "last_week_hold_pct": 32.81,
-    "close_price": 61.2,
-    "price_change": 5.5
+    "latest_change": -0.55,
+    "total_change": -0.78,
+    "last_week_hold_pct": 32.26,
+    "close_price": 63.5,
+    "price_change": 0.2
   },
   {
     "rank": 13,
@@ -269,21 +269,21 @@
     "stock_name": "晶呈科技",
     "is_taiwan50": false,
     "category": "櫃化學",
-    "threshold_code": 30,
+    "threshold_code": 31,
     "threshold_shares": 400,
     "weekly_changes": {
-      "20261120": 0.69,
       "20261127": -1.7,
       "20261204": 0.05,
       "20261211": -0.04,
       "20261218": 0.0,
-      "20261224": -0.84
+      "20261224": -0.84,
+      "20261231": 0.04
     },
-    "latest_change": -0.84,
-    "total_change": -1.84,
-    "last_week_hold_pct": 31.36,
-    "close_price": 195.0,
-    "price_change": -4.5
+    "latest_change": 0.04,
+    "total_change": -2.49,
+    "last_week_hold_pct": 31.4,
+    "close_price": 199.0,
+    "price_change": -3.5
   },
   {
     "rank": 14,
@@ -294,17 +294,17 @@
     "threshold_code": 50,
     "threshold_shares": 400,
     "weekly_changes": {
-      "20261120": -2.47,
       "20261127": -1.68,
       "20261204": -1.69,
       "20261211": -0.6,
       "20261218": 0.15,
-      "20261224": 0.35
+      "20261224": 0.35,
+      "20261231": 0.57
     },
-    "latest_change": 0.35,
-    "total_change": -5.94,
-    "last_week_hold_pct": 30.99,
+    "latest_change": 0.57,
+    "total_change": -2.9,
+    "last_week_hold_pct": 31.56,
     "close_price": 12.15,
-    "price_change": -0.05
+    "price_change": -0.15
   }
 ]
